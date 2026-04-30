@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "74631490978",
+    "project_id": "complaint-management-sys-8deb3",
+    "storage_bucket": "complaint-management-sys-8deb3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:74631490978:android:5c115c572a99f2b0fad6fb",
+        "android_client_info": {
+          "package_name": "com.example.complaint_management_system"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "74631490978-t07fq9rst2vsgnu3c9k422m50gerr1sg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgYr3qxuVCBQC12Pj9IHg8XT7FLvQKAOA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "74631490978-t07fq9rst2vsgnu3c9k422m50gerr1sg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
